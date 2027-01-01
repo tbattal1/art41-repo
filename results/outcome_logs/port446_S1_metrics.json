@@ -1,0 +1,175 @@
+{
+  "portid": "port446",
+  "portname": "Hamburg",
+  "shock": "S1",
+  "generated_utc": "2027-01-01T12:29:30.936103+00:00",
+  "codebook_version": "v2.9",
+  "script_version": "v5.3",
+  "data_source": "snapshot:Hamburg_COVID.csv",
+  "snapshot_file": "data/snapshots/july2026/Hamburg_COVID.csv",
+  "snapshot_sha256_12": "3c01f8472c54",
+  "results": {
+    "portcalls": {
+      "level": {
+        "raw": {
+          "definition": "LEVEL-raw (raw level; exposed to seasonality)",
+          "baseline_weekly_mean": 144.37,
+          "trough_week": "2020-06-15",
+          "trough_value": 114.0,
+          "drop_depth_pct": 21.03,
+          "recovery_first_touch": {
+            "week": "2020-07-20",
+            "weeks_from_trough": 5
+          },
+          "recovery_sustained_4wk": {
+            "week": null,
+            "weeks_from_trough": null
+          },
+          "half_life": {
+            "week": "2020-07-13",
+            "weeks_from_trough": 4
+          }
+        },
+        "mask": {
+          "definition": "LEVEL-mask (trough search without ISO weeks 51-53 and 1)",
+          "baseline_weekly_mean": 144.37,
+          "trough_week": "2020-06-15",
+          "trough_value": 114.0,
+          "drop_depth_pct": 21.03,
+          "recovery_first_touch": {
+            "week": "2020-07-20",
+            "weeks_from_trough": 5
+          },
+          "recovery_sustained_4wk": {
+            "week": null,
+            "weeks_from_trough": null
+          },
+          "half_life": {
+            "week": "2020-07-13",
+            "weeks_from_trough": 4
+          }
+        },
+        "seasonal": {
+          "definition": "LEVEL-seasonal (adjusted by the seasonal profile of baseline year 2019)",
+          "baseline_weekly_mean": 144.37,
+          "trough_week": "2020-06-15",
+          "trough_value": 111.2,
+          "drop_depth_pct": 22.97,
+          "recovery_first_touch": {
+            "week": "2020-07-20",
+            "weeks_from_trough": 5
+          },
+          "recovery_sustained_4wk": {
+            "week": null,
+            "weeks_from_trough": null
+          },
+          "half_life": {
+            "week": "2020-07-13",
+            "weeks_from_trough": 4
+          }
+        }
+      },
+      "yoy": {
+        "definition": "YOY ratio to the same ISO week, 4-week rolling mean (ref 2019; seasonally adjusted)",
+        "trough_week": "2020-07-06",
+        "trough_ratio": 0.8169,
+        "pre_shock_level": null,
+        "k24_applied": false,
+        "drop_depth_pct": 18.31,
+        "recovery_first_touch": {
+          "week": "2020-08-10",
+          "weeks_from_trough": 5
+        },
+        "recovery_sustained_4wk": {
+          "week": "2020-09-14",
+          "weeks_from_trough": 10
+        },
+        "half_life": {
+          "week": "2020-07-27",
+          "weeks_from_trough": 3
+        }
+      }
+    },
+    "portcalls_container": {
+      "level": {
+        "raw": {
+          "definition": "LEVEL-raw (raw level; exposed to seasonality)",
+          "baseline_weekly_mean": 73.33,
+          "trough_week": "2020-03-16",
+          "trough_value": 57.0,
+          "drop_depth_pct": 22.27,
+          "recovery_first_touch": {
+            "week": "2020-07-13",
+            "weeks_from_trough": 17
+          },
+          "recovery_sustained_4wk": {
+            "week": null,
+            "weeks_from_trough": null
+          },
+          "half_life": {
+            "week": "2020-03-23",
+            "weeks_from_trough": 1
+          }
+        },
+        "mask": {
+          "definition": "LEVEL-mask (trough search without ISO weeks 51-53 and 1)",
+          "baseline_weekly_mean": 73.33,
+          "trough_week": "2020-03-16",
+          "trough_value": 57.0,
+          "drop_depth_pct": 22.27,
+          "recovery_first_touch": {
+            "week": "2020-07-13",
+            "weeks_from_trough": 17
+          },
+          "recovery_sustained_4wk": {
+            "week": null,
+            "weeks_from_trough": null
+          },
+          "half_life": {
+            "week": "2020-03-23",
+            "weeks_from_trough": 1
+          }
+        },
+        "seasonal": {
+          "definition": "LEVEL-seasonal (adjusted by the seasonal profile of baseline year 2019)",
+          "baseline_weekly_mean": 73.33,
+          "trough_week": "2020-02-10",
+          "trough_value": 52.5,
+          "drop_depth_pct": 28.41,
+          "recovery_first_touch": {
+            "week": "2020-06-01",
+            "weeks_from_trough": 16
+          },
+          "recovery_sustained_4wk": {
+            "week": null,
+            "weeks_from_trough": null
+          },
+          "half_life": {
+            "week": "2020-02-24",
+            "weeks_from_trough": 2
+          }
+        }
+      },
+      "yoy": {
+        "definition": "YOY ratio to the same ISO week, 4-week rolling mean (ref 2019; seasonally adjusted)",
+        "trough_week": "2020-04-06",
+        "trough_ratio": 0.822,
+        "pre_shock_level": null,
+        "k24_applied": false,
+        "drop_depth_pct": 17.8,
+        "recovery_first_touch": {
+          "week": "2020-08-03",
+          "weeks_from_trough": 17
+        },
+        "recovery_sustained_4wk": {
+          "week": "2020-08-03",
+          "weeks_from_trough": 17
+        },
+        "half_life": {
+          "week": "2020-07-27",
+          "weeks_from_trough": 16
+        }
+      }
+    }
+  }
+}

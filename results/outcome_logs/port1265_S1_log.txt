@@ -1,0 +1,8 @@
+Outcome engine v5.3 | 2027-01-01T12:29:30.193793+00:00
+portid=port1265 shock=S1
+baseline ('2019-01-01', '2019-12-31') | window ('2020-01-01', '2020-09-30') | yoy_ref 2019
+threshold=0.95 sustain=4wk roll=4wk
+SNAPSHOT (fixed): data/snapshots/july2026/TangerMed_COVID.csv sha256[:12]=ea637f67671d
+ISO weekly: 390 complete weeks (2019-01-07 -> 2026-06-22)
+NOTE: ISO W53 mapped to W52 (portcalls)
+NOTE: ISO W53 mapped to W52 (portcalls_container)
