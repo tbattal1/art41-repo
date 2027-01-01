@@ -2,8 +2,6 @@
 title: "ART-41 R1 — Exposure Conditions: Pre-registered Coding Rules (draft v1, for approval before any data are pulled)"
 ---
 
-**Hocam için özet (TR).** Bu belge, hesaplama yapılmadan *önce* sabitlenecek kuralları içeriyor. Onayından sonra tek bir harfi değiştirmeden veriyi çekeceğim; değişiklik gerekirse codebook değişiklik günlüğüne gerekçeli yazılacak. Karar noktaları **[KARAR]** ile işaretli; geri kalanı önerilen metin. Semboller: E_C (COVID maruziyeti), E_R (Kızıldeniz maruziyeti), D (hat bağımlılığı), Q (partner-bölge ticaret oranı), Z (Akdeniz/Kızıldeniz bitişikliği). A/B (kalibrasyon), C1–C5, N, P90/P50/P10, S1–S3 (ek dosyalar) ile çakışmadığı kontrol edildi.
-
 ---
 
 # 1. Purpose and status within the design
@@ -18,9 +16,9 @@ Both remote conditions are measured from sources that are (i) external to the po
 
 **Source.** Oxford COVID-19 Government Response Tracker (OxCGRT), *StringencyIndex_Average*, national level, daily (Hale et al., 2021; DOI 10.1038/s41562-021-01079-8). Data file: the OxCGRT final national-level CSV (version and download date recorded in the coding sheet; SHA-256 stored with the data snapshot).
 
-**Measure.** E_C(raw) = arithmetic mean of the daily national StringencyIndex_Average from **1 March 2020 to 31 December 2020** (inclusive). Rationale for the window: the COVID outcome window is 2020Q1–2021Q4, but the demand collapse that the resilience-loss score measures formed in 2020; 2021 stringency reflects vaccination and variant dynamics that overlap with recovery and would blur exposure with response. **[KARAR 1: window = 2020 only (proposed) vs full 2020–2021 outcome window.]**
+**Measure.** E_C(raw) = arithmetic mean of the daily national StringencyIndex_Average from **1 March 2020 to 31 December 2020** (inclusive). Rationale for the window: the COVID outcome window is 2020Q1–2021Q4, but the demand collapse that the resilience-loss score measures formed in 2020; 2021 stringency reflects vaccination and variant dynamics that overlap with recovery and would blur exposure with response. **[DECISION 1: window = 2020 only (proposed) vs full 2020–2021 outcome window.]**
 
-**Calibration.** Direct method with scale-anchored thresholds on the 0–100 index: full membership (0.95) at ≥ 70; crossover (0.50) at 55; full non-membership (0.05) at ≤ 40. Anchors are set on the index's own scale rather than on sample percentiles, in line with Reviewer 3's preference and to avoid the outlier sensitivity flagged for the outcome calibration. If, after computation, more than 80 % of cases fall on one side of the crossover, the skew is reported (Section 4.6) and the condition is retained; anchors are **not** moved post hoc. **[KARAR 2: anchors 70/55/40 — alternatives 75/60/45 or 65/50/35.]**
+**Calibration.** Direct method with scale-anchored thresholds on the 0–100 index: full membership (0.95) at ≥ 70; crossover (0.50) at 55; full non-membership (0.05) at ≤ 40. Anchors are set on the index's own scale rather than on sample percentiles, in line with Reviewer 3's preference and to avoid the outlier sensitivity flagged for the outcome calibration. If, after computation, more than 80 % of cases fall on one side of the crossover, the skew is reported (Section 4.6) and the condition is retained; anchors are **not** moved post hoc. **[DECISION 2: anchors 70/55/40 — alternatives 75/60/45 or 65/50/35.]**
 
 **Sub-national robustness (pre-committed).** OxCGRT publishes sub-national indices for Australia, Brazil, Canada, China and the United States. As a robustness check only, E_C is recomputed for Melbourne (Victoria), Santos (São Paulo), Vancouver (British Columbia), Shanghai (Shanghai) and Los Angeles / New York–New Jersey (California / New York) using the sub-national series, and the two-step analysis is re-run. The national series remains primary for comparability across the 22 cases.
 
@@ -59,7 +57,7 @@ Q = (value of the port country's 2023 merchandise trade with partner countries o
 - United States: Q is computed from US Census Bureau foreign-trade statistics by customs district (New York district), since the two US cases differ in lane exposure. Los Angeles has D = 0 and needs no Q.
 - Q is computed only for D = 1 ports (15 cases). Source: UN Comtrade (or WITS front end), reference year 2023, reporter = port country; download date, query parameters and file checksum recorded.
 
-Threshold: Q is "high" if Q ≥ 0.40 — i.e., at least two-fifths of the country's inter-regional containerisable trade crosses Suez. **[KARAR 3: 0.40 proposed; it is a conventional cut and is declared as such; sensitivity at 0.30 and 0.50 is pre-committed.]**
+Threshold: Q is "high" if Q ≥ 0.40 — i.e., at least two-fifths of the country's inter-regional containerisable trade crosses Suez. **[DECISION 3: 0.40 proposed; it is a conventional cut and is declared as such; sensitivity at 0.30 and 0.50 is pre-committed.]**
 
 ## 3.3 Indicator Z — Mediterranean / Red Sea adjacency (binary)
 

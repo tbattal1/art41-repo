@@ -1,0 +1,7 @@
+Outcome engine v5.3 | 2027-01-01T12:29:30.334809+00:00
+portid=port254 shock=S2
+baseline ('2023-01-01', '2023-09-30') | window ('2023-11-19', '2024-11-18') | yoy_ref 2022
+threshold=0.95 sustain=4wk roll=4wk
+S2 yoy reference year=2022 (last clean year before the Red Sea crisis; codebook Section B)
+SNAPSHOT (fixed): data/snapshots/july2026/Colombo_RedSea.csv sha256[:12]=b46a10c1b33b
+ISO weekly: 390 complete weeks (2019-01-07 -> 2026-06-22)

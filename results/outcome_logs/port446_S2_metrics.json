@@ -1,0 +1,175 @@
+{
+  "portid": "port446",
+  "portname": "Hamburg",
+  "shock": "S2",
+  "generated_utc": "2027-01-01T12:29:30.774213+00:00",
+  "codebook_version": "v2.9",
+  "script_version": "v5.3",
+  "data_source": "snapshot:Hamburg_RedSea.csv",
+  "snapshot_file": "data/snapshots/july2026/Hamburg_RedSea.csv",
+  "snapshot_sha256_12": "3c01f8472c54",
+  "results": {
+    "portcalls": {
+      "level": {
+        "raw": {
+          "definition": "LEVEL-raw (raw level; exposed to seasonality)",
+          "baseline_weekly_mean": 122.92,
+          "trough_week": "2024-01-01",
+          "trough_value": 101.0,
+          "drop_depth_pct": 17.83,
+          "recovery_first_touch": {
+            "week": "2024-01-08",
+            "weeks_from_trough": 1
+          },
+          "recovery_sustained_4wk": {
+            "week": "2024-01-22",
+            "weeks_from_trough": 3
+          },
+          "half_life": {
+            "week": "2024-01-08",
+            "weeks_from_trough": 1
+          }
+        },
+        "mask": {
+          "definition": "LEVEL-mask (trough search without ISO weeks 51-53 and 1)",
+          "baseline_weekly_mean": 122.92,
+          "trough_week": "2024-05-06",
+          "trough_value": 102.0,
+          "drop_depth_pct": 17.02,
+          "recovery_first_touch": {
+            "week": "2024-05-13",
+            "weeks_from_trough": 1
+          },
+          "recovery_sustained_4wk": {
+            "week": "2024-09-02",
+            "weeks_from_trough": 17
+          },
+          "half_life": {
+            "week": "2024-05-13",
+            "weeks_from_trough": 1
+          }
+        },
+        "seasonal": {
+          "definition": "LEVEL-seasonal (adjusted by the seasonal profile of baseline year 2022)",
+          "baseline_weekly_mean": 122.92,
+          "trough_week": "2024-05-06",
+          "trough_value": 85.29,
+          "drop_depth_pct": 30.61,
+          "recovery_first_touch": {
+            "week": "2024-05-13",
+            "weeks_from_trough": 1
+          },
+          "recovery_sustained_4wk": {
+            "week": "2024-07-22",
+            "weeks_from_trough": 11
+          },
+          "half_life": {
+            "week": "2024-05-13",
+            "weeks_from_trough": 1
+          }
+        }
+      },
+      "yoy": {
+        "definition": "YOY ratio to the same ISO week, 4-week rolling mean (ref 2022; seasonally adjusted)",
+        "trough_week": "2024-01-22",
+        "trough_ratio": 0.8363,
+        "pre_shock_level": 0.9892,
+        "k24_applied": false,
+        "drop_depth_pct": 16.37,
+        "recovery_first_touch": {
+          "week": "2024-02-12",
+          "weeks_from_trough": 3
+        },
+        "recovery_sustained_4wk": {
+          "week": "2024-02-12",
+          "weeks_from_trough": 3
+        },
+        "half_life": {
+          "week": "2024-02-12",
+          "weeks_from_trough": 3
+        }
+      }
+    },
+    "portcalls_container": {
+      "level": {
+        "raw": {
+          "definition": "LEVEL-raw (raw level; exposed to seasonality)",
+          "baseline_weekly_mean": 65.9,
+          "trough_week": "2024-01-01",
+          "trough_value": 46.0,
+          "drop_depth_pct": 30.19,
+          "recovery_first_touch": {
+            "week": "2024-01-08",
+            "weeks_from_trough": 1
+          },
+          "recovery_sustained_4wk": {
+            "week": "2024-04-01",
+            "weeks_from_trough": 13
+          },
+          "half_life": {
+            "week": "2024-01-08",
+            "weeks_from_trough": 1
+          }
+        },
+        "mask": {
+          "definition": "LEVEL-mask (trough search without ISO weeks 51-53 and 1)",
+          "baseline_weekly_mean": 65.9,
+          "trough_week": "2024-02-26",
+          "trough_value": 53.0,
+          "drop_depth_pct": 19.57,
+          "recovery_first_touch": {
+            "week": "2024-03-04",
+            "weeks_from_trough": 1
+          },
+          "recovery_sustained_4wk": {
+            "week": "2024-04-01",
+            "weeks_from_trough": 5
+          },
+          "half_life": {
+            "week": "2024-03-04",
+            "weeks_from_trough": 1
+          }
+        },
+        "seasonal": {
+          "definition": "LEVEL-seasonal (adjusted by the seasonal profile of baseline year 2022)",
+          "baseline_weekly_mean": 65.9,
+          "trough_week": "2024-01-01",
+          "trough_value": 47.36,
+          "drop_depth_pct": 28.12,
+          "recovery_first_touch": {
+            "week": "2024-01-08",
+            "weeks_from_trough": 1
+          },
+          "recovery_sustained_4wk": {
+            "week": "2024-03-04",
+            "weeks_from_trough": 9
+          },
+          "half_life": {
+            "week": "2024-01-08",
+            "weeks_from_trough": 1
+          }
+        }
+      },
+      "yoy": {
+        "definition": "YOY ratio to the same ISO week, 4-week rolling mean (ref 2022; seasonally adjusted)",
+        "trough_week": "2024-01-22",
+        "trough_ratio": 0.8059,
+        "pre_shock_level": 0.9974,
+        "k24_applied": false,
+        "drop_depth_pct": 19.41,
+        "recovery_first_touch": {
+          "week": "2024-02-12",
+          "weeks_from_trough": 3
+        },
+        "recovery_sustained_4wk": {
+          "week": "2024-02-12",
+          "weeks_from_trough": 3
+        },
+        "half_life": {
+          "week": "2024-02-12",
+          "weeks_from_trough": 3
+        }
+      }
+    }
+  }
+}

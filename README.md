@@ -1,8 +1,8 @@
 # No Best Model, Only Best Matches — replication package (revision R1)
 
-Replication package for *No Best Model, Only Best Matches: Governance Configurations, Two Shocks, and the Asymmetry of Port Resilience* (fsQCA; 22 container ports; COVID-19 and Red Sea windows). Manuscript under review at *Research in Transportation Business & Management*, VSI "Port Governance – Reloaded".
+Replication package for *No Best Model, Only Best Matches: An fsQCA of container port governance and resilience to shocks* (fsQCA; 22 container ports; COVID-19 and Red Sea windows). Manuscript under review at *Research in Transportation Business & Management*, VSI "Port Governance – Reloaded".
 
-**Version 1.2.0 (November 2026)** completes the package that was promised in the submitted manuscript and corrects four coding/analysis items disclosed in the revision (Gdańsk C5, codebook K18; directional expectations for fragility, K19; measurement windows, K22 — the submitted text misstated the windows actually used; the Mersin Red Sea cell, K24 — a pre-existing 2023 decline measured against the 2022 base was reported as Red Sea fragility; see `data/snapshots/README.md` and codebook §B.7–B.9). Version 1.1.0 (July 2026) contained the codebook, four pilot coding sheets, one data snapshot and the analysis script only.
+**Version 1.2.0 (January 2027)** completes the package that was promised in the submitted manuscript and corrects four coding/analysis items disclosed in the revision (Gdańsk C5, codebook K18; directional expectations for fragility, K19; measurement windows, K22 — the submitted text misstated the windows actually used; the Mersin Red Sea cell, K24 — a pre-existing 2023 decline measured against the 2022 base was reported as Red Sea fragility; see `data/snapshots/README.md` and codebook §B.7–B.9). Version 1.1.0 (July 2026) contained the codebook, four pilot coding sheets, one data snapshot and the analysis script only.
 
 ## Contents
 
@@ -27,7 +27,8 @@ src/
   run_all_snapshots.py         batch runner for 22 ports x 2 shocks (Shanghai = port1188 + port2027)
   e_covid.py, fetch_comtrade.py, compute_Q.py   exposure indicators
   ART41_R1_analysis.R          complete fsQCA analysis: calibration, necessity, sufficiency, robustness, two-step
-results/                       outputs of ART41_R1_analysis.R and of the outcome engine (metrics JSON, weekly CSV, logs)
+results/                       outputs of ART41_R1_analysis.R and of the outcome engine
+  outcome_logs/                44 runs of the outcome engine (log, metrics JSON, weekly CSV); index.csv lists port and input file
 docs/                          design document, pilot decision log, exposure pre-registration (rules fixed before data retrieval)
 ```
 
@@ -38,15 +39,17 @@ docs/                          design document, pilot decision log, exposure pre
 python3 src/art41_outcome.py --portid Rotterdam --shock S1 --snapshot data/snapshots/july2026/Rotterdam_COVID.csv
 # full fsQCA analysis (R 4.3.3, QCA 3.25, admisc 0.41)
 Rscript src/ART41_R1_analysis.R
-# Supplementary S1 tables, figures 1-3 and graphical abstract
+# Supplementary S1 tables, figures 1-5 and graphical abstract
 Rscript src/export_S1.R && python3 src/build_S1.py
-python3 src/make_figure1.py && python3 src/make_figures.py && python3 src/make_graphical_abstract.py results/figures
+python3 src/make_figure_workflow.py && python3 src/make_figure2_map.py && python3 src/make_figure_method.py && python3 src/make_figures.py && python3 src/make_graphical_abstract.py results/figures
 ```
 
 ## Notes on provenance
 
 - Governance conditions were coded as of end-2019 by a single coder under the locked codebook; the coding sheets record the source for every cell. The replication of the July 2026 PortWatch pulls in November 2026 is documented in `data/snapshots/README.md`, including any differences caused by PortWatch's retroactive revisions.
-- The exposure conditions were added at revision; their rules were fixed and archived (`docs/exposure_rules_v1.md`) before any data were retrieved, and the two subsequent amendments (anchor source; Z definition) are logged with their reasons in the codebook (K17a, K17c).
+- The exposure conditions were added at revision; their rules were fixed and archived (`docs/exposure_rules_v1.md`) before any data were retrieved, and the two subsequent amendments (anchor source; Z definition) are logged with their reasons in the codebook (K17a, K17c). On 1 January 2027 the Turkish summary at the top of that file was removed, and the Turkish marker word at its three decision points was translated. Rules and numbers are unchanged.
+- The run logs in `results/outcome_logs/` were produced on 1 January 2027 from the 44 frozen series with an English-language copy of `src/art41_outcome.py`; the calculations are the same. `src/art41_outcome.py` itself gives the same values in all 44 runs. Depth and half-life match `data/conditions_and_raw_outcomes_v4.csv`; the logs give depth to two decimals and the data file to one.
+- **Coder line.** The coder line of 18 coding sheets reads "author, with AI coding assistance; author sign-off". The Turkish working files of six of these ports (Busan, Colombo, Jebel Ali, Port Klang, Shanghai, and Singapore) name an AI assistant as coder, with the author's approval. The codebook mentions a "coding assistant", and its Turkish versions count the assistant among the coders. Correction by the author, 1 January 2027: the AI tool named in these records was used to find sources and check references. The author assigned every score.
 
 ## Licence
 
